@@ -1,0 +1,4 @@
+-r cfmg_sign_app/requirements.txt
+pytest==9.2.0
+PyYAML==6.0.4
+ruff==0.17.6

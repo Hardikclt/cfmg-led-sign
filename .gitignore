@@ -1,0 +1,14 @@
+/.venv/
+/data/
+options.json
+.env
+.env.*
+secrets.yaml
+*.pcap
+*.pcapng
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite3-*
+.pytest_cache/
+.ruff_cache/

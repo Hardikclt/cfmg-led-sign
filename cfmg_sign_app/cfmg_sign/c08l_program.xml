@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Node Level="1" Type="HD_Controller_Plugin">
+    <Attribute Name="AppVersion">7.10.53.0</Attribute>
+    <Attribute Name="DeviceModel">C08L</Attribute>
+    <Attribute Name="Height">160</Attribute>
+    <Attribute Name="InsertProject">0</Attribute>
+    <Attribute Name="NewSpecialEffect">close</Attribute>
+    <Attribute Name="Rotation">0</Attribute>
+    <Attribute Name="Stretch">0</Attribute>
+    <Attribute Name="SvnVersion">13691</Attribute>
+    <Attribute Name="TimeZone">-18000</Attribute>
+    <Attribute Name="Width">320</Attribute>
+    <Attribute Name="ZoomModulus">0</Attribute>
+    <Attribute Name="__NAME__">Screen</Attribute>
+    <Attribute Name="mimiScreen">0</Attribute>
+    <List Name="communication" Index="0">
+        <ListItem id="" name="" />
+    </List>
+    <Node Level="2" Type="HD_OrdinaryScene_Plugin">
+        <Attribute Name="Alpha">255</Attribute>
+        <Attribute Name="BgColor">-16777216</Attribute>
+        <Attribute Name="BgMode">BgImage</Attribute>
+        <Attribute Name="Checked">2</Attribute>
+        <Attribute Name="FixedDuration">30000</Attribute>
+        <Attribute Name="FrameEffect">0</Attribute>
+        <Attribute Name="FrameSpeed">4</Attribute>
+        <Attribute Name="FrameType">0</Attribute>
+        <Attribute Name="Friday">0</Attribute>
+        <Attribute Name="Monday">0</Attribute>
+        <Attribute Name="MotleyIndex">0</Attribute>
+        <Attribute Name="PlayIndex">0</Attribute>
+        <Attribute Name="PlayMode">LoopTime</Attribute>
+        <Attribute Name="PlayTimes">1</Attribute>
+        <Attribute Name="PlayeTime">30</Attribute>
+        <Attribute Name="PurityColor">255</Attribute>
+        <Attribute Name="PurityIndex">0</Attribute>
+        <Attribute Name="Saturday">0</Attribute>
+        <Attribute Name="SpaceStartTime">00:00:00</Attribute>
+        <Attribute Name="SpaceStopTime">23:59:59</Attribute>
+        <Attribute Name="Sunday">0</Attribute>
+        <Attribute Name="Thursday">0</Attribute>
+        <Attribute Name="TricolorIndex">0</Attribute>
+        <Attribute Name="Tuesday">0</Attribute>
+        <Attribute Name="UseSpacifiled">0</Attribute>
+        <Attribute Name="Volume">100</Attribute>
+        <Attribute Name="Wednesday">0</Attribute>
+        <Attribute Name="__GUID__" />
+        <Attribute Name="__NAME__" />
+        <List Name="__FileList__" Index="-1" />
+        <Node Level="3" Type="HD_Frame_Plugin">
+            <Attribute Name="Alpha">255</Attribute>
+            <Attribute Name="ChildType">HD_Photo_Plugin</Attribute>
+            <Attribute Name="FrameSpeed">4</Attribute>
+            <Attribute Name="FrameType">0</Attribute>
+            <Attribute Name="Height">160</Attribute>
+            <Attribute Name="Index">0</Attribute>
+            <Attribute Name="LockArea">0</Attribute>
+            <Attribute Name="MotleyIndex">0</Attribute>
+            <Attribute Name="PurityColor">255</Attribute>
+            <Attribute Name="PurityIndex">0</Attribute>
+            <Attribute Name="TricolorIndex">0</Attribute>
+            <Attribute Name="Width">320</Attribute>
+            <Attribute Name="X">0</Attribute>
+            <Attribute Name="Y">0</Attribute>
+            <Attribute Name="__GUID__" />
+            <Attribute Name="__NAME__">Image</Attribute>
+            <Node Level="4" Type="HD_Photo_Plugin">
+                <Attribute Name="ClearEffect">0</Attribute>
+                <Attribute Name="ClearTime">4</Attribute>
+                <Attribute Name="ConvertImage" />
+                <Attribute Name="DispEffect">0</Attribute>
+                <Attribute Name="DispTime">4</Attribute>
+                <Attribute Name="HoldTime">50</Attribute>
+                <Attribute Name="KeepRatio">0</Attribute>
+                <Attribute Name="PreloadFilePath" />
+                <Attribute Name="SpeedTimeIndex">4</Attribute>
+                <Attribute Name="__GUID__" />
+                <Attribute Name="__NAME__">Photo</Attribute>
+                <List Name="__FileList__" Index="0">
+                    <ListItem FileKey="Photo" MD5="" FileName="" />
+                </List>
+            </Node>
+        </Node>
+    </Node>
+</Node>

@@ -1,0 +1,28 @@
+name: Tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: |
+            requirements-dev.txt
+            cfmg_sign_app/requirements.txt
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m ruff check cfmg_sign_app tests
+      - run: python -m pytest
+      - if: runner.os == 'Linux'
+        run: |
+          docker build --tag cfmg-led-sign:test cfmg_sign_app
+          docker run --rm cfmg-led-sign:test python -m cfmg_sign --help
